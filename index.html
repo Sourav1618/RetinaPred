@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sourav Paul | Computational Biology Portfolio</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { font-size: 118.75%; }
+        body { font-family: "Segoe UI", system-ui, Arial, sans-serif; background: #f7f9f9; color: #14232b; line-height: 1.6; }
+        a { color: #1e97b8; }
+        .wrap { max-width: 1180px; margin: auto; padding: 0 20px; }
+
+        /* Navigation */
+        nav { background: #fff; border-bottom: 1px solid #d5dfe1; position: sticky; top: 0; }
+        nav .wrap { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 12px 20px; }
+        nav a { color: #14232b; text-decoration: none; font-size: .95rem; font-weight: 700; }
+        nav a:first-child { margin-right: auto; }
+
+        /* Header */
+        header { background: #0f3d65; color: #fff; padding: 64px 0; }
+        h1, h2 { font-family: Georgia, serif; }
+        h1 { font-size: clamp(2.3rem, 7vw, 3.8rem); line-height: 1.15; }
+        header p { max-width: 62ch; margin-top: 14px; color: #d8e8e8; }
+        .hero { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+        .photo { width: 370px; border-radius: 8px; }
+        .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+        .links a { color: #fff; border: 1px solid #8fb5b5; border-radius: 4px; padding: 8px 16px; text-decoration: none; }
+        .links a:first-child { background: #fff; color: #0f3d65; }
+
+        /* Sections */
+        section { padding: 48px 0; border-bottom: 1px solid #d5dfe1; scroll-margin-top: 64px; }
+        h2 { font-size: 1.8rem; margin-bottom: 24px; }
+        h3 { font-size: 1.1rem; }
+        ul { padding-left: 18px; }
+        li { margin-bottom: 6px; }
+        .meta { color: #52656e; font-size: .92rem; }
+
+        /* Projects: one box per row */
+        article { background: #fff; border: 2px solid #d5dfe1; border-radius: 10px; padding: 16px; margin-bottom: 18px; }
+        article p { margin: 8px 0; }
+        article a { margin-right: 16px; }
+
+        /* Education table */
+        .table { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; background: #fff; }
+        th, td { text-align: left; padding: 10px 12px; border: 1px solid #d5dfe1; }
+        th { background: #e9f0f0; }
+
+        /* Skills and experience */
+        .row { display: grid; grid-template-columns: 190px 1fr; gap: 8px 24px; margin-bottom: 26px; }
+
+        /* Mobile */
+        @media (max-width: 620px) {
+            html { font-size: 106.25%; }
+            .hero { flex-direction: column; align-items: flex-start; }
+            .photo { width: 240px; }
+            .row { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="wrap">
+            <a href="#top">Sourav Paul</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#publications">Publications</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header id="top">
+        <div class="wrap hero">
+            <div>
+                <h1>Sourav Paul</h1>
+                <p>I'm an M.Tech Biotechnology student at IIT Guwahati, working in the intersection domain of virology,
+                    computational biology, bioinformatics and data science to study viruses and biological systems.</p>
+
+                <div class="links">
+                    <a href="mailto:sourav.paul@iitg.ac.in" target="_blank">Email me</a>
+                    <a href="https://github.com/Sourav1618" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/sourav-paul-058639243" target="_blank">LinkedIn</a>
+                    <a href="https://drive.google.com/file/d/19buCIR-LHut08WBcghzengzO_M2cEU5T/view?usp=sharing" target="_blank">Download my CV</a>
+                </div>
+            </div>
+            <img class="photo" src="https://drive.google.com/thumbnail?id=1yoogzGwPiyp2ff_bFi-4-P1zeXMDMQPp&sz=w1000"
+                alt="Photo of me (it is taking time to load)" referrerpolicy="no-referrer">
+        </div>
+    </header>
+
+    <main class="wrap">
+
+        <section id="about">
+            <h2>About</h2>
+            <p>Hi, I'm Sourav Paul, and I'd describe myself as an omnivert person. <br> I'm pursuing an M.Tech in
+                Biotechnology at IIT Guwahati. I also hold a PGDIIT from IIT Gandhinagar and a B.Tech in Biotechnology
+                from NIT Durgapur. <br> I enjoy working at the intersection of virology, computational biology, and data
+                science, and I like solving virological problems with computational approaches. I also enjoy web
+                scraping and finding meaning in data through analysis. <br> Right now, I'm studying the evolutionary
+                dynamics and mutational profiles of Newcastle disease virus (NDV) and Japanese encephalitis virus (JEV).
+                I'm also applying machine learning and deep learning models to these datasets. <br> Outside academics, I
+                play chess. I also like to sit by the IITG lake, a peaceful place where I can think and enjoy nature. I
+                love exploring new topics and discussing ideas, so if you have one in mind, feel free to DM me.
+            </p>
+
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="table">
+                <table>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Institute</th>
+                        <th>CGPA/Percentage</th>
+                        <th>Years</th>
+                    </tr>
+                    <tr>
+                        <td>M.Tech</td>
+                        <td>IIT Guwahati</td>
+                        <td>8.72 (CGPA)</td>
+                        <td>2025 - present</td>
+                    </tr>
+                    <tr>
+                        <td>PGDIIT</td>
+                        <td>IIT Gandhinagar</td>
+                        <td>8.15 (CGPA)</td>
+                        <td>2024 - 2025</td>
+                    </tr>
+                    <tr>
+                        <td>B.Tech</td>
+                        <td>NIT Durgapur</td>
+                        <td>8.13 (CGPA)</td>
+                        <td>2020 - 2024</td>
+                    </tr>
+                    <tr>
+                        <td>Senior Secondary</td>
+                        <td>Fulia Sikshaniketan (WBCHSE)</td>
+                        <td>90.06%</td>
+                        <td>2019 - 2020</td>
+                    </tr>
+                    <tr>
+                        <td>Secondary</td>
+                        <td>Fulia Sikshaniketan (WBBSE)</td>
+                        <td>84.4%</td>
+                        <td>2017 - 2018</td>
+                    </tr>
+                </table>
+            </div>
+
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <h3>NDVGenoPred: NDV genotype prediction. (Under preparation)</h3>
+                <div class="meta">Sep 2026 - present, under review. Guide: Dr. Sachin Kumar, IIT Guwahati</div>
+                    <p>We built an alignment-free Python pipeline that predicts Newcastle disease virus genotypes from F-gene sequences using 6-mer TF-IDF features. We compared 10 different ML models on 2,662 sequences (23 genotypes) with a leakage-controlled evaluation. The linear SVM achieved 0.9996 cross-validated accuracy and a perfect test-set score, training in about 3 seconds. <b style="color: rgb(5, 134, 87);"> I am preparing the work as a research paper for publication.</b></p>
+                <a href="https://sourav1618.github.io/NDVGenoPred/" target="_blank">Live app</a>
+            </article>
+            <article>
+                <h3>Evolution Dynamics and Mutational Trajectories in the F and HN Proteins Reveal Distinct Evolutionary Strategies Among Class II Newcastle Disease Virus Genotypes. (Under review)</h3>
+                <div class="meta">Jun 2025 - present, under review. Guide: Dr. Sachin Kumar, IIT Guwahati</div>
+                <p>We analysed HN and F protein mutation crosstalk and selection pressures, with phylogenetic and Bayesian MCMC modelling in MEGA, IQ-TREE, jModelTest and BEAST.
+                We have used 1,863 F protein sequences (10 class II genotypes, 1940-2025) and 435 HN protein sequences (5 genotypes, 1971-2024). Genotype VII dominated the F dataset (41.8%), showed a significant rising temporal trend (slope = 0.01, p = 0.001) and had the highest mutation tolerance (399 sites). Genotype pairs VI-VII, V-XIII and V-XIV showed similar mutation patterns (r = 0.69, 0.95 and 0.97). Both proteins were mainly under purifying selection, the F cleavage site (112-117) varied little, and genotype VII carried positively selected sites in F (4, 28, 170) and HN (31, 362, 540). Codon bias was weaker in duck-derived sequences (ENC 56.09) than in chicken-derived ones (ENC 54.03). From the dominant mutations we generated 101 candidate sequences (11 HN, 90 F). Overall, genotypes follow distinct evolutionary strategies, and genotype VII is a priority for surveillance and vaccine design. <b  style="color: rgb(5, 134, 87);">Manuscript submitted to a peer-reviewed journal and currently under review.</b></p>
+                <p></p>
+            </article>
+            <article>
+                <h3>Evidence of Intra- and Inter- genotypic Recombination in Newcastle Disease Virus genotypes VII and XIII. (Under review)</h3>
+                <div class="meta">Jun 2025 - present, under review. Guide: Dr. Sachin Kumar, IIT Guwahati</div>
+                <p>We analysed 144 complete NDV genomes (genotypes VII and XIII) using seven detection methods in RDP5 to look for recombination, which can shape how the virus evolves. We identified 26 intra-VII, 4 intra-XIII and 3 inter-genotypic high-confidence recombination events, mostly in the N, P and HN genes. We also measured selection pressure across all six genes and compared AlphaFold-predicted structures of recombinant proteins against the LaSota vaccine strain. Our results show ongoing localized recombination, with strong purifying selection across the genome. <b style="color: rgb(5, 134, 87);">This work has been submitted to a journal and is under review.</b></p>
+                <p></p>
+            </article>
+            <article>
+                <h3>Genotype- and Host-Specific Codon Usage Bias, Selection Pressure and Recombination in Japanese Encephalitis Virus. (Under review)</h3>
+                <div class="meta">Jun 2025 - present, under review. Guide: Dr. Sachin Kumar, IIT Guwahati</div>
+                <p>We analysed 414 complete JEV genomes (genotypes I-V) from human, mosquito and pig hosts to study codon usage, selection pressure and recombination. JEV showed weak, selection-driven codon bias, best matched to human codon usage and least matched to its mosquito vector. We also found genotype-specific positively selected sites and recombination events between genotypes I and III in mosquito and pig sequences. <b style="color: rgb(5, 134, 87);">Manuscript submitted to a peer-reviewed journal and currently under review.</b> <b style="color: rgb(189, 9, 15);">Best Poster Presentation Award, IAVPHS (2026)</b></p>
+                <p></p>
+            </article>
+
+
+
+            <article>
+                <h3 style="color: rgb(7, 73, 154);">AI-based diagnostic model for rotavirus in children (published 2025)</h3>
+                <div class="meta">May - Jul 2023, published. Guide: Dr. Nima D. Namsa, Tezpur University</div>
+                <p>We developed machine learning models that predict rotavirus-associated acute gastroenteritis in children from clinical symptoms alone, without laboratory tests, to support diagnosis in resource-limited hospitals. Using data from 509 children at a hospital in Imphal, India, we applied correlation analysis and ANOVA F-test feature selection, then compared seven classifiers (SVM, KNN, logistic regression, naive Bayes, decision tree, random forest and XGBoost). Random forest performed best, with 81.4% accuracy, an F1 score of 0.869 and an AUC of 0.89, followed by XGBoost (78.4% accuracy, AUC 0.849). The results suggest that symptom-based models could offer a low-cost screening aid, although validation on larger, multi-centre datasets is still needed. <b style="color: rgb(189, 9, 15);">Inter IIT Tech Meet 14.0.</b> </p>
+                <a href="https://peerj.com/articles/19025/" target="_blank">Paper</a>
+            </article>
+
+            <article>
+                <h3 style="color: rgb(7, 73, 154);">Impact of the Rotavac Vaccine on Rotavirus Disease and Strain Diversity in India (published 2025)</h3>
+                <div class="meta">May - Jul 2023, published. Guide: Dr. Nima D. Namsa, Tezpur University</div>
+                <p>We carried out a systematic review and meta-analysis of 49 studies (1986-2022) to see how rotavirus vaccination has affected hospital-based disease and circulating genotypes in Indian children under 5. Using a random-effects model, we found that the pooled prevalence of rotavirus gastroenteritis fell from 33% before vaccination to 23% after it, and meta-regression showed that vaccination significantly reduced gastroenteritis hospitalizations and deaths. G1P[8] was the dominant genotype before and after vaccination, while G3P[8] increased after immunisation and G2 rose in western India. These shifts show the need for continued genotype surveillance to detect emerging strains and guide future vaccine policy.</p>
+                <a href="https://www.nitag-resource.org/resources/impact-rotavac-vaccine-hospital-based-disease-prevalence-and-strain-diversity-india" target="_blank">Paper</a>
+            </article>
+            <article>
+                <h3>Flipkart Insights: smartphone sales analysis</h3>
+                <div class="meta">2026, personal project</div>
+                <p>I scraped 984 smartphone listings (Apple, Samsung and OnePlus, priced above ₹20,000) from Flipkart using Python (Requests and BeautifulSoup). I collected prices, discounts, specifications, ratings and review counts into a pandas dataset, then cleaned it and ran exploratory analysis with Matplotlib and Seaborn. Apple led the segment, with roughly twice the sales of Samsung or OnePlus, and customer reviews were strongly linked to sales (r = 0.92) while price and discount were not. Demand was concentrated in the ₹25,000-90,000 range, with 8 GB RAM and 128 GB storage the most common configurations. These findings point to review quality and a focus on mid-premium price points as the main drivers of smartphone sales.</p>
+                <a href="https://github.com/Sourav1618/Flipkart_webscrap_dataanalysis" target="_blank">Code</a>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <div class="row">
+                <h3>Computational Biology</h3>
+                <ul>
+                    <li>
+                        <b>Sequence Analysis:</b> BLAST, MAFFT, Clustal Omega, Biopython
+                    </li>
+                    <li>
+                        <b>Phylogenetics and Molecular Evolution:</b> BEAST, HyPhy, Datamonkey, RDP5, TempEst, Tracer,
+                        FigTree
+                    </li>
+                    <li>
+                        <b>Transcriptomics:</b> FastQC, HISAT2, STAR, DESeq2
+                    </li>
+                    <li>
+                        <b>Structural Bioinformatics:</b>
+                        <ul>
+                            <li><b>Prediction:</b> AlphaFold3, SWISS-MODEL</li>
+                            <li><b>Docking:</b> AutoDock Vina, HADDOCK</li>
+                            <li><b>Simulation:</b> GROMACS</li>
+                            <li><b>Visualisation:</b> PyMOL, ChimeraX</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <b>Network Analysis:</b> Cytoscape, STRING, WGCNA, NetworkX
+                    </li>
+                </ul>
+            </div>
+
+            <div class="row">
+                <h3>Programming</h3>
+                <div>Python, R, MATLAB</div>
+            </div>
+
+            <div class="row">
+                <h3>Machine Learning</h3>
+                <div>scikit-learn, PyTorch</div>
+            </div>
+
+            <div class="row">
+                <h3>Web and Databases</h3>
+                <div>HTML, CSS, FastAPI, MySQL</div>
+            </div>
+
+            <div class="row">
+                <h3>Tools and Systems</h3>
+                <div>Git, GitHub, Linux, Windows</div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <div class="row">
+                <div class="meta">May - Aug 2026<br>Remote, India</div>
+                <div>
+                    <h3>Research Intern, Next Gen Scientists Foundation (NGSF)</h3>
+                    <ul>
+                        <li>Analyzed the evolution of the rotavirus spike protein and its codon usage bias to track
+                            mutational changes.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="meta">May - Jul 2023<br>Assam, India</div>
+                <div>
+                    <h3>Research Intern, Tezpur University</h3>
+                    <ul>
+                        <li>Built a machine learning model to predict rotavirus infection from symptoms.</li>
+                        <li>Conducted a meta-analysis of the effects of rotavirus vaccines on disease burden and strain
+                            diversity in India.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="publications">
+            <h2>Publications</h2>
+            <ul>
+                <li>
+                    <strong>Paul S</strong>, Rahman M, Dolley A, Saikia K, Singh CS, Mohammed A, Muteeb G, Sarmah R,
+                    Namsa ND.
+                    A retrospective study using machine learning to develop predictive model to identify
+                    rotavirus-associated acute gastroenteritis in children.
+                    <em>PeerJ</em> 13:e19025 (2025).
+                    <a href="https://peerj.com/articles/19025/" target="_blank" rel="noopener noreferrer">Read the
+                        article</a>
+                </li>
+                <li>
+                    Impact of Rotavac Vaccine on Hospital-Based Disease Prevalence and Strain Diversity in India:
+                    A Systematic Review and Meta-Analysis.
+                    <em>Reviews in Medical Virology</em> (2025).
+                    <a href="https://www.nitag-resource.org/resources/impact-rotavac-vaccine-hospital-based-disease-prevalence-and-strain-diversity-india"
+                        target="_blank" rel="noopener noreferrer">Read the article</a>
+                </li>
+            </ul>
+        </section>
+
+        <section id="achievements">
+    <h2>Achievements and Responsibilities</h2>
+    <ul>
+        <li>Best Poster Presentation Award, IAVPHS (2026)</li>
+        <li>NGSF Scholar, one of 7 selected from 400 students (2026)</li>
+        <li>Departmental Placement Representative, Biotechnology, BSBE (2026)</li>
+        <li>Participant, Inter IIT Tech Meet 14.0 (SAC-EC), IIT Patna (2025)</li>
+        <li>Qualified GATE 2026 (Data Science and Artificial Intelligence) and GATE 2025 (Biotechnology)</li>
+        <li>Published one research paper and one review paper (2025)</li>
+    </ul>
+</section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Ph no: +91 7029208050</p>
+            <p>Gmail: <a href="mailto:sourav.paul@iitg.ac.in">sourav.paul@iitg.ac.in</a>/ <a
+                    href="mailto:souravpaul1.618@gmail.com">souravpaul1.618@gmail.com</a></p>
+        </section>
+
+    </main>
+</body>
+
+</html>
